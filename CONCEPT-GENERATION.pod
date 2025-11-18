@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Device Functions: User vs. Designer Perspective</title>
+    <style>
+        /* Optional: Basic styling for better readability */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 8px;
+            text-align: left;
+        }
+        th {
+            background-color: #f2f2f2;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Device Functions: User vs. Designer Perspective</h2>
+    
+    <table>
+        <thead>
+            <tr>
+                <th>Functions from User Perspective</th>
+                <th>Functions from Designer Perspective</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Understand spoken speech by reading text</td>
+                <td>Implement real-time speech-to-text processing on ESP32</td>
+            </tr>
+            <tr>
+                <td>Select preferred language like English / Hi</td>
+                <td>Program multi-language support and UI switching</td>
+            </tr>
+            <tr>
+                <td>Receive vibration or LED alerts when som</td>
+                <td>Integrate microphone with noise filtering for clarity</td>
+            </tr>
+            <tr>
+                <td>View simple sign language icons for basic</td>
+                <td>Design haptic (vibration) and LED alert mechanism</td>
+            </tr>
+            <tr>
+                <td>Adjust text size for readability</td>
+                <td>Develop a clean, minimal UX for touch navigation</td>
+            </tr>
+            <tr>
+                <td>Adjust text size for readability</td>
+                <td>Store common words mapped to sign icon animations</td>
+            </tr>
+            <tr>
+                <td>Use the device comfortably in noisy enviro</td>
+                <td>Optimize power consumption for longer battery life</td>
+            </tr>
+            <tr>
+                <td>Detect emergency words like "Help" and g</td>
+                <td>Optimize power consumption for longer battery life</td>
+            </tr>
+            <tr>
+                <td>Interact with touch screen easily with large</td>
+                <td>Provide visual listening indicator (waveform / icon)</td>
+            </tr>
+            <tr>
+                <td>Carry the device anywhere due to portable</td>
+                <td>Secure data — no continuous recording without permissio</td>
+            </tr>
+            <tr>
+                <td>Charge and use the device for long duratio</td>
+                <td>Maintain compact ergonomic casing for handheld use</td>
+            </tr>
+            <tr>
+                <td>View conversation history on screen for ok</td>
+                <td>Include an emergency alert algorithm for critical keywords</td>
+            </tr>
+            <tr>
+                <td>Trust the device for quick response withou</td>
+                <td>Use large readable fonts and color contrast for visibility</td>
+            </tr>
+            <tr>
+                <td>Privacy — device listens only when user</td>
+                <td>Manage memory for storing message history</td>
+            </tr>
+            <tr>
+                <td>Quick switching between modes (Text only</td>
+                <td>Add audio input calibration for varying environments</td>
+            </tr>
+            <tr>
+                <td>Know when device is actively listening thr</td>
+                <td>Implement speaker-independent voice recognition</td>
+            </tr>
+            <tr>
+                <td>See battery level status on screen</td>
+                <td>Provide OTA or cable firmware update facility</td>
+            </tr>
+            <tr>
+                <td>Expect accuracy in converting speech to te</td>
+                <td>Ensure hardware components are cost-effective and durabl</td>
+            </tr>
+            <tr>
+                <td>Safe and user-friendly interface for hearing</td>
+                <td>Conduct usability testing with hearing-impaired users</td>
+            </tr>
+        </tbody>
+    </table>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Subfunctions and Concept Designs</title>
+    <style>
+        /* Basic styling for better readability and structure */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 10px;
+            text-align: left;
+        }
+        th {
+            background-color: #d9e9f6; /* Light blue/grey header color */
+            font-weight: bold;
+        }
+        .function-tree-box {
+            text-align: center;
+            margin-top: 40px;
+        }
+        .function-box {
+            display: inline-block;
+            padding: 10px 20px;
+            border: 2px solid #555;
+            background-color: #f0f0f0;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+        .arrow {
+            font-size: 20px;
+            display: block;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>System Subfunctions and Concept Designs</h2>
+    
+    <table>
+        <thead>
+            <tr>
+                <th>Serial No.</th>
+                <th>Subfunctions</th>
+                <th colspan="4" style="text-align: center; background-color: #a8d0eb;">CONCEPT DESIGN</th>
+            </tr>
+            <tr>
+                <th></th> 
+                <th></th>
+                <th>Concept 1</th>
+                <th>Concept 2</th>
+                <th>Concept 3</th>
+                <th>Concept 4</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td>Interface</td>
+                <td>Touchscreen</td>
+                <td>Voice Assistant</td>
+                <td>Mobile App Interface</td>
+                <td>Gesture-Control System</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Greeting the user</td>
+                <td></td>
+                <td>Welcome message</td>
+                <td>Push notification</td>
+                <td>Visual animation</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>Understanding inputs</td>
+                <td>buttons and keyboard</td>
+                <td>Speech recognition</td>
+                <td>Text or tap input on phone</td>
+                <td>Motion sensors</td>
+            </tr>
+            <tr>
+                <td>4</td>
+                <td>Payment options</td>
+                <td>cash acceptor</td>
+                <td>Voice-guided digital payment</td>
+                <td>Touchscreen</td>
+                <td>Contactless payment</td>
+            </tr>
+            <tr>
+                <td>5</td>
+                <td>Giving output</td>
+                <td>Display screen</td>
+                <td>Spoken feedback</td>
+                <td>App notifications</td>
+                <td>Light or motion feedback</td>
+            </tr>
+            <tr>
+                <td>6</td>
+                <td>Security</td>
+                <td>PIN or biometric login</td>
+                <td>Voice authentication</td>
+                <td>Password / Face ID</td>
+                <td>Motion pattern recognition</td>
+            </tr>
+            <tr>
+                <td>7</td>
+                <td>Power supply</td>
+                <td>Mains electricity</td>
+                <td>Rechargeable battery</td>
+                <td>Smartphone battery</td>
+                <td>Solar/rechargeable system</td>
+            </tr>
+        </tbody>
+    </table>
+
