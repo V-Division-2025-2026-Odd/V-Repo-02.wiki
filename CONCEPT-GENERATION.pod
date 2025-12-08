@@ -241,9 +241,9 @@ L<text|url>
 
 
 
-<img width="1951" height="916" alt="Screenshot 2025-12-02 112216" src="https://github.com/user-attachments/assets/43472beb-3942-4ce8-8101-78049c7c86ad" />
+<img width="950" height="500" alt="Screenshot 2025-12-02 112216" src="https://github.com/user-attachments/assets/43472beb-3942-4ce8-8101-78049c7c86ad" />
 
 
 
-<img width="1164" height="665" alt="Screenshot 2025-12-02 112508" src="https://github.com/user-attachments/assets/d11bafca-417b-4264-93fc-72efcd6985b9" />
-<img width="981" height="1280" alt="image" src="https://github.com/user-attachments/assets/b012458b-de29-430a-93b7-c2d1fcb1cbbf" />
+<img width="800" height="450" alt="Screenshot 2025-12-02 112508" src="https://github.com/user-attachments/assets/d11bafca-417b-4264-93fc-72efcd6985b9" />
+<img width="550" height="350" alt="image" src="https://github.com/user-attachments/assets/b012458b-de29-430a-93b7-c2d1fcb1cbbf" />
