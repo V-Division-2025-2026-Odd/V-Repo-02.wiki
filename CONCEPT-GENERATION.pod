@@ -1,4 +1,4 @@
-L<text|url><!DOCTYPE html>
+L<text|url>L<text|url><!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -247,3 +247,20 @@ L<text|url>
 
 <img width="800" height="450" alt="Screenshot 2025-12-02 112508" src="https://github.com/user-attachments/assets/d11bafca-417b-4264-93fc-72efcd6985b9" />
 <img width="550" height="350" alt="image" src="https://github.com/user-attachments/assets/b012458b-de29-430a-93b7-c2d1fcb1cbbf" />
+
+
+<img width="550" height="350" alt="Screenshot 2025-12-08 191836" src="https://github.com/user-attachments/assets/c767e065-34f3-42af-a646-bdd3b059184a" /> 
+
+
+<img width="550" height="350" alt="Screenshot 2025-12-08 192140" src="https://github.com/user-attachments/assets/4824f523-c810-49b7-98df-4125f288744c" />
+
+
+
+<img width="550" height="350" alt="Screenshot 2025-12-08 192154" src="https://github.com/user-attachments/assets/99278ce4-2c28-474a-bc4a-2c984eb2d12d" />
+
+
+
+<img width="550" height="350" alt="Screenshot 2025-12-08 192210" src="https://github.com/user-attachments/assets/04d76962-82e3-410d-beb4-9d876cf32808" />
+
+
+<img width="550" height="350" alt="Screenshot 2025-12-08 192223" src="https://github.com/user-attachments/assets/3e87bc72-c9e9-42c5-8510-06d83308c7a3" />
